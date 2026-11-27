@@ -1,0 +1,25 @@
+singleton Theme 1.0 Theme.qml
+singleton Tr 1.0 Tr.qml
+singleton Recall 1.0 Recall.qml
+T 1.0 T.qml
+Glyph 1.0 Glyph.qml
+Btn 1.0 Btn.qml
+RecallIcon 1.0 RecallIcon.qml
+Hatch 1.0 Hatch.qml
+LaneTrack 1.0 LaneTrack.qml
+PlayerBar 1.0 PlayerBar.qml
+SpeedMenu 1.0 SpeedMenu.qml
+SearchField 1.0 SearchField.qml
+Banner 1.0 Banner.qml
+StateMessage 1.0 StateMessage.qml
+TranscriptView 1.0 TranscriptView.qml
+ItemList 1.0 ItemList.qml
+SearchResults 1.0 SearchResults.qml
+CalendarRail 1.0 CalendarRail.qml
+WeekStrip 1.0 WeekStrip.qml
+DatePopover 1.0 DatePopover.qml
+HelpOverlay 1.0 HelpOverlay.qml
+Toast 1.0 Toast.qml
+MainView 1.0 MainView.qml
+CompactPanel 1.0 CompactPanel.qml
+Chip 1.0 Chip.qml

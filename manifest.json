@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.zzhan111.recall",
+  "name": "Recall",
+  "version": "0.2.0-beta.1",
+  "author": "zzhan111",
+  "license": "MIT",
+  "description": "回听：在顶栏回溯另一台 Windows 电脑上 Screenpipe 录下的声音——按日期和时间浏览、看转写、点句跳播。",
+  "kinds": ["bar-widget", "panel"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "panel": "RecallWindow.qml"
+  },
+  "barWidget": {
+    "displayName": "Recall",
+    "description": "Screenpipe 录音回溯：今日两路概览、搜索、就地播放，右键打开完整回溯。",
+    "category": "Media",
+    "aliases": ["recall", "screenpipe", "回听"],
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
